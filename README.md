@@ -17,6 +17,9 @@
 the runtime, the pages and the controls, on your CPU and, where it is exact and faster, your GPU (WebGPU). There's nothing to install, no account
 to make, and no server answers for you: the page only serves files, and nothing you type leaves your device.
 
+Why its answers are exact before they are fast: [the bankML thesis](https://rage.pythai.net/bankml-thesis/), in full and read aloud
+([for machines](https://cryptoagi.github.io/bankml/thesis/llms.txt)).
+
 <table>
 <tr>
 <td width="33%" valign="top">
